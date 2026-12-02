@@ -36,6 +36,19 @@ main{max-width:1080px;margin:auto;padding:24px 18px 60px}.hero{padding:42px 28px
 <div id="modal" class="hidden" style="position:fixed;inset:0;background:#43203dcc;z-index:30;display:grid;place-items:center;padding:15px"><div class="panel" style="width:min(510px,100%);max-height:92vh;overflow:auto"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">🛒 Create Order</h2><button class="small" onclick="closeModal()">✕</button></div><p id="selectedText" class="notice"></p><div class="field"><label>Your Name</label><input id="customer" placeholder="ឈ្មោះរបស់អ្នក"></div><div class="field"><label>Roblox Username (មិនមែន Password)</label><input id="roblox" placeholder="Roblox Username"></div><div class="field"><label>Payment Method</label><select id="payMethod"><option>KHQR / Bank Transfer</option><option>Contact store to confirm</option></select></div><div class="field"><label>Note (optional)</label><textarea id="note" rows="2" placeholder="កំណត់ចំណាំ"></textarea></div><button class="primary" style="width:100%" onclick="createOrder()">Confirm Order</button><p class="notice">សុវត្ថិភាព៖ មិនត្រូវបញ្ចូល Roblox Password, Email Password, Bank PIN ឬ OTP ទេ។</p></div></div>
 
 <script>
+  <section class="aba-payment">
+  <h2>💗 ABA KHQR PAYMENT</h2>
+  <p>Scan QR to Pay</p>
+
+  <img
+    src="aba-qr.png"
+    alt="MiLU STORE ABA QR Code"
+    style="width:250px;max-width:90%;border-radius:15px;"
+  >
+
+  <p>ABA Bank | MiLU STORE</p>
+  <p>Thank you for shopping with us 🎀</p>
+</section>
 const PRODUCT_KEY='milu_roblox_products',ORDER_KEY='milu_roblox_orders';
 const defaults=[
 {id:'r80',name:'80 Robux',price:0.99},{id:'r160',name:'160 Robux',price:1.99},
