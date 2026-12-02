@@ -16,19 +16,6 @@ main{max-width:1080px;margin:auto;padding:24px 18px 60px}.hero{padding:42px 28px
 @media(max-width:500px){.grid,.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.hero h1{font-size:43px}.heading{align-items:flex-start;flex-direction:column}}
 </style></head>
 <body>
-<section class="aba-payment">
-  <h2>💗 ABA KHQR PAYMENT</h2>
-  <p>Scan QR to Pay</p>
-
-  <img
-    src="aba-qr.png"
-    alt="MiLU STORE ABA QR Code"
-    style="width:250px;max-width:90%;border-radius:15px;"
-  >
-
-  <p>ABA Bank | MiLU STORE</p>
-  <p>Thank you for shopping with us 🎀</p>
-</section>
 <header><div class="nav"><div class="logo">♡ MiLU STORE</div><nav><button onclick="go('home')">Home</button><button onclick="go('shop')">Robux Shop</button><button onclick="go('how')">How to Order</button><button onclick="go('track')">Track Order</button><button onclick="go('admin')">Admin</button></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="kicker">ROBLOX TOP UP • PINK FANTASY</div><h1>MiLU STORE</h1><p>Welcome to MiLU STORE! ជ្រើសរើសកញ្ចប់ Robux ដែលអ្នកចង់បាន បង្កើត Order និងទាក់ទងហាងដើម្បីបញ្ជាក់ការទូទាត់។</p><div class="actions"><button class="primary" onclick="go('shop')">💎 Buy Robux</button><button onclick="go('how')">🌸 How to Order</button></div></section>
@@ -78,4 +65,17 @@ function setStatus(i,s){orders[i].status=s;persist();renderAdmin()}
 function exportCSV(){let rows=[['Order ID','Customer','Roblox Username','Package','Price','Payment','Status','Date'],...orders.map(o=>[o.id,o.name,o.rb,o.product,o.price,o.payment,o.status,o.date])];let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='milu-roblox-orders.csv';a.click();URL.revokeObjectURL(a.href)}
 function contactStore(){alert('សូមកំណត់ Messenger link របស់ Facebook Page MiLU STORE ក្នុងកូដ មុនផ្សព្វផ្សាយ Website។')}
 renderProducts();
-</script></body></html>
+</script>
+<section class="aba-payment">
+  <h2>💗 ABA KHQR PAYMENT</h2>
+  <p>Scan QR to Pay</p>
+
+  <img
+    src="aba-qr.png"
+    alt="MiLU STORE ABA QR Code"
+    style="width:250px;max-width:90%;border-radius:15px;"
+  >
+
+  <p>ABA Bank | MiLU STORE</p>
+  <p>Thank you for shopping with us 🎀</p>
+</section></body></html>
